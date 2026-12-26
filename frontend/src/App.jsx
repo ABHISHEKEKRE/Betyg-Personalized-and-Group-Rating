@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation, useNavigationType } from 'react-router-dom';
+// import { BrowserRouter as Router, Routes, Route, useLocation, useNavigationType } from 'react-router-dom';
 import Navbar from './components/navbar';
 import Home from './pages/home';
 import Search from './pages/search';
@@ -17,7 +17,7 @@ import Footer from './components/footer';
 import Onboarding from './pages/Onboarding';
 import ImportRatings from './pages/ImportRatings';
 import Layout from './components/Layout';
-
+import { BrowserRouter as Router, Routes, Route, useLocation, useNavigationType, Navigate } from 'react-router-dom';
 
 // Every page starts at the top, except when going back
 function StartAtTop() {
@@ -50,6 +50,7 @@ function App() {
             <Route path="/login" element={<Login />} />
             <Route path="/logout" element={<Logout />} />
             <Route path="/signup" element={<Signup />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
             {/* <Route path="/onboarding" element={<Onboarding />} /> */}
           </Route>
         </Routes>
