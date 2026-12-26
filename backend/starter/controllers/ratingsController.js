@@ -183,3 +183,32 @@ exports.getUserRatings = async (req, res) => {
     res.status(500).json({ success: false, message: 'Internal Server Error' });
   }
 }
+// For the browser extension, which sends { username, movie } and shows the text it gets back
+exports.getExtensionRating = async (req, res) => {
+  const { username, movie } = req.body || {};
+  if (typeof username !== 'string' || typeof movie !== 'string') {
+    return res.status(400).json({ error: 'Send a username and a movie' });
+  }
+  try {
+    const user = await User.findOne({ username }).select('_id').lean();
+    if (!user) return res.json({ rating: 'No account with this username' });
+
+    req.user = { id: user._id };
+    req.body = { movieTitle: movie };
+    const reply = {
+      status: () => reply,
+      json: (a) => {
+        let rating = a.message || 'N/A';
+        if (a.your_rating) rating = `${a.your_rating} (you rated it)`;
+        else if (a.predicted_rating) rating = a.predicted_rating.toFixed(1);
+        else if (a.ratings_needed) rating = `Rate ${a.ratings_needed} more on the site first`;
+        const s = a.similarity_score;
+        return res.json({ rating, similarity: typeof s === 'number' ? `${Math.round(s * 100)}%` : 'N/A' });
+      }
+    };
+    await exports.getPredictedRating(req, reply);
+  } catch (err) {
+    console.error('Extension error:', err);
+    res.status(500).json({ error: 'Internal Server Error' });
+  }
+};
