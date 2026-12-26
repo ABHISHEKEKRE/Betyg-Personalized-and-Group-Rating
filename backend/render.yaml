@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: movie-backend
+    runtime: node
+    plan: free
+    region: singapore # pick the one nearest your Atlas cluster; it can't be changed later
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWTSECRET
+        generateValue: true
+      # Render asks for these when you create the service
+      - key: MONGO_URI
+        sync: false
+      - key: OMDBAPI
+        sync: false
+      - key: TMDB_API_KEY
+        sync: false

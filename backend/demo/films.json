@@ -1,0 +1,538 @@
+[
+  {
+    "taste": "scifi",
+    "title": "Inception",
+    "year": 2010,
+    "rated": "PG-13",
+    "runtime": "148 min",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "director": "Christopher Nolan",
+    "actors": "Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page",
+    "imdbRating": 8.8,
+    "metascore": 74,
+    "plot": "A thief who steals secrets by entering people's dreams is offered a clean record if he can plant an idea in someone's mind instead."
+  },
+  {
+    "taste": "scifi",
+    "title": "Interstellar",
+    "year": 2014,
+    "rated": "PG-13",
+    "runtime": "169 min",
+    "genre": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "director": "Christopher Nolan",
+    "actors": "Matthew McConaughey, Anne Hathaway, Jessica Chastain",
+    "imdbRating": 8.7,
+    "metascore": 74,
+    "plot": "With Earth failing, a former pilot leads a space mission through a wormhole to look for a new home for humanity."
+  },
+  {
+    "taste": "scifi",
+    "title": "The Matrix",
+    "year": 1999,
+    "rated": "R",
+    "runtime": "136 min",
+    "genre": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "director": "Lana Wachowski, Lilly Wachowski",
+    "actors": "Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss",
+    "imdbRating": 8.7,
+    "metascore": 73,
+    "plot": "A hacker learns that the world he knows is a computer simulation run by machines and joins the rebels fighting them."
+  },
+  {
+    "taste": "scifi",
+    "title": "Arrival",
+    "year": 2016,
+    "rated": "PG-13",
+    "runtime": "116 min",
+    "genre": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "director": "Denis Villeneuve",
+    "actors": "Amy Adams, Jeremy Renner, Forest Whitaker",
+    "imdbRating": 7.9,
+    "metascore": 81,
+    "plot": "A linguist is recruited by the military to communicate with aliens after their spacecraft land around the world."
+  },
+  {
+    "taste": "scifi",
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "rated": "R",
+    "runtime": "164 min",
+    "genre": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "director": "Denis Villeneuve",
+    "actors": "Ryan Gosling, Harrison Ford, Ana de Armas",
+    "imdbRating": 8.0,
+    "metascore": 81,
+    "plot": "A replicant hunter in a bleak future uncovers a secret that sends him looking for a missing blade runner."
+  },
+  {
+    "taste": "scifi",
+    "title": "The Martian",
+    "year": 2015,
+    "rated": "PG-13",
+    "runtime": "144 min",
+    "genre": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "director": "Ridley Scott",
+    "actors": "Matt Damon, Jessica Chastain, Kristen Wiig",
+    "imdbRating": 8.0,
+    "metascore": 80,
+    "plot": "An astronaut left behind on Mars has to survive by science and wit while NASA plans a rescue mission."
+  },
+  {
+    "taste": "scifi",
+    "title": "Ex Machina",
+    "year": 2015,
+    "rated": "R",
+    "runtime": "108 min",
+    "genre": [
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "director": "Alex Garland",
+    "actors": "Alicia Vikander, Domhnall Gleeson, Oscar Isaac",
+    "imdbRating": 7.7,
+    "metascore": 78,
+    "plot": "A young programmer is invited to test whether a humanoid robot with artificial intelligence is truly conscious."
+  },
+  {
+    "taste": "scifi",
+    "title": "Edge of Tomorrow",
+    "year": 2014,
+    "rated": "PG-13",
+    "runtime": "113 min",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "director": "Doug Liman",
+    "actors": "Tom Cruise, Emily Blunt, Bill Paxton",
+    "imdbRating": 7.9,
+    "metascore": 71,
+    "plot": "A soldier fighting an alien invasion is caught in a time loop and relives the same battle every time he dies."
+  },
+  {
+    "taste": "romance",
+    "title": "The Notebook",
+    "year": 2004,
+    "rated": "PG-13",
+    "runtime": "123 min",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "director": "Nick Cassavetes",
+    "actors": "Ryan Gosling, Rachel McAdams, James Garner",
+    "imdbRating": 7.8,
+    "metascore": 53,
+    "plot": "A poor young man and a rich young woman fall in love one summer and are separated by class and time."
+  },
+  {
+    "taste": "romance",
+    "title": "Titanic",
+    "year": 1997,
+    "rated": "PG-13",
+    "runtime": "194 min",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "director": "James Cameron",
+    "actors": "Leonardo DiCaprio, Kate Winslet, Billy Zane",
+    "imdbRating": 7.9,
+    "metascore": 75,
+    "plot": "A young aristocrat falls in love with a penniless artist aboard the doomed ocean liner."
+  },
+  {
+    "taste": "romance",
+    "title": "La La Land",
+    "year": 2016,
+    "rated": "PG-13",
+    "runtime": "128 min",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "director": "Damien Chazelle",
+    "actors": "Ryan Gosling, Emma Stone, John Legend",
+    "imdbRating": 8.0,
+    "metascore": 94,
+    "plot": "A jazz pianist and an actress fall in love in Los Angeles while chasing dreams that pull them apart."
+  },
+  {
+    "taste": "romance",
+    "title": "Pride & Prejudice",
+    "year": 2005,
+    "rated": "PG",
+    "runtime": "129 min",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "director": "Joe Wright",
+    "actors": "Keira Knightley, Matthew Macfadyen, Rosamund Pike",
+    "imdbRating": 7.8,
+    "metascore": 82,
+    "plot": "A spirited young woman and a proud wealthy gentleman overcome their first impressions and fall in love."
+  },
+  {
+    "taste": "romance",
+    "title": "Notting Hill",
+    "year": 1999,
+    "rated": "PG-13",
+    "runtime": "124 min",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "director": "Roger Michell",
+    "actors": "Hugh Grant, Julia Roberts, Rhys Ifans",
+    "imdbRating": 7.2,
+    "metascore": 68,
+    "plot": "A London bookshop owner's quiet life changes when he falls in love with a famous film star."
+  },
+  {
+    "taste": "romance",
+    "title": "Before Sunrise",
+    "year": 1995,
+    "rated": "R",
+    "runtime": "101 min",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "director": "Richard Linklater",
+    "actors": "Ethan Hawke, Julie Delpy",
+    "imdbRating": 8.1,
+    "metascore": 77,
+    "plot": "Two strangers meet on a train and spend one night walking around Vienna, talking and falling in love."
+  },
+  {
+    "taste": "romance",
+    "title": "About Time",
+    "year": 2013,
+    "rated": "R",
+    "runtime": "123 min",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "director": "Richard Curtis",
+    "actors": "Domhnall Gleeson, Rachel McAdams, Bill Nighy",
+    "imdbRating": 7.8,
+    "metascore": 55,
+    "plot": "A young man who can travel back in his own life uses the gift to win the woman he loves."
+  },
+  {
+    "taste": "romance",
+    "title": "Crazy Rich Asians",
+    "year": 2018,
+    "rated": "PG-13",
+    "runtime": "120 min",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "director": "Jon M. Chu",
+    "actors": "Constance Wu, Henry Golding, Michelle Yeoh",
+    "imdbRating": 6.9,
+    "metascore": 74,
+    "plot": "A professor travels to Singapore to meet her boyfriend's family and finds out how rich and disapproving they are."
+  },
+  {
+    "taste": "horror",
+    "title": "The Conjuring",
+    "year": 2013,
+    "rated": "R",
+    "runtime": "112 min",
+    "genre": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "director": "James Wan",
+    "actors": "Vera Farmiga, Patrick Wilson, Lili Taylor",
+    "imdbRating": 7.5,
+    "metascore": 68,
+    "plot": "Two paranormal investigators help a family terrorised by a dark presence in their farmhouse."
+  },
+  {
+    "taste": "horror",
+    "title": "Hereditary",
+    "year": 2018,
+    "rated": "R",
+    "runtime": "127 min",
+    "genre": [
+      "Drama",
+      "Horror",
+      "Mystery"
+    ],
+    "director": "Ari Aster",
+    "actors": "Toni Collette, Milly Shapiro, Gabriel Byrne",
+    "imdbRating": 7.3,
+    "metascore": 87,
+    "plot": "After the grandmother dies, a grieving family is haunted by disturbing events and a sinister inheritance."
+  },
+  {
+    "taste": "horror",
+    "title": "Get Out",
+    "year": 2017,
+    "rated": "R",
+    "runtime": "104 min",
+    "genre": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "director": "Jordan Peele",
+    "actors": "Daniel Kaluuya, Allison Williams, Bradley Whitford",
+    "imdbRating": 7.8,
+    "metascore": 85,
+    "plot": "A young Black man visits his white girlfriend's parents, and his unease about them turns to terror."
+  },
+  {
+    "taste": "horror",
+    "title": "The Shining",
+    "year": 1980,
+    "rated": "R",
+    "runtime": "146 min",
+    "genre": [
+      "Drama",
+      "Horror"
+    ],
+    "director": "Stanley Kubrick",
+    "actors": "Jack Nicholson, Shelley Duvall, Danny Lloyd",
+    "imdbRating": 8.4,
+    "metascore": 68,
+    "plot": "A writer looking after an empty hotel for the winter is driven to violence by an evil presence there."
+  },
+  {
+    "taste": "horror",
+    "title": "A Quiet Place",
+    "year": 2018,
+    "rated": "PG-13",
+    "runtime": "90 min",
+    "genre": [
+      "Drama",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "director": "John Krasinski",
+    "actors": "Emily Blunt, John Krasinski, Millicent Simmonds",
+    "imdbRating": 7.5,
+    "metascore": 82,
+    "plot": "A family must live in silence to hide from deadly monsters that hunt by sound."
+  },
+  {
+    "taste": "horror",
+    "title": "Insidious",
+    "year": 2010,
+    "rated": "PG-13",
+    "runtime": "103 min",
+    "genre": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "director": "James Wan",
+    "actors": "Patrick Wilson, Rose Byrne, Lin Shaye",
+    "imdbRating": 6.8,
+    "metascore": 52,
+    "plot": "Parents try to stop evil spirits from trapping their comatose son in a ghostly realm."
+  },
+  {
+    "taste": "horror",
+    "title": "The Exorcist",
+    "year": 1973,
+    "rated": "R",
+    "runtime": "122 min",
+    "genre": [
+      "Horror"
+    ],
+    "director": "William Friedkin",
+    "actors": "Ellen Burstyn, Max von Sydow, Linda Blair",
+    "imdbRating": 8.1,
+    "metascore": 83,
+    "plot": "A mother asks two priests to save her daughter, who is possessed by a demon."
+  },
+  {
+    "taste": "horror",
+    "title": "It Follows",
+    "year": 2014,
+    "rated": "R",
+    "runtime": "100 min",
+    "genre": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "director": "David Robert Mitchell",
+    "actors": "Maika Monroe, Keir Gilchrist, Olivia Luccardi",
+    "imdbRating": 6.8,
+    "metascore": 83,
+    "plot": "A young woman is stalked by a deadly supernatural force that passes from person to person."
+  },
+  {
+    "taste": "animation",
+    "title": "Toy Story",
+    "year": 1995,
+    "rated": "G",
+    "runtime": "81 min",
+    "genre": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "director": "John Lasseter",
+    "actors": "Tom Hanks, Tim Allen, Don Rickles",
+    "imdbRating": 8.3,
+    "metascore": 96,
+    "plot": "A cowboy doll feels threatened when a new spaceman toy becomes the favourite in a boy's room."
+  },
+  {
+    "taste": "animation",
+    "title": "Finding Nemo",
+    "year": 2003,
+    "rated": "G",
+    "runtime": "100 min",
+    "genre": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "director": "Andrew Stanton, Lee Unkrich",
+    "actors": "Albert Brooks, Ellen DeGeneres, Alexander Gould",
+    "imdbRating": 8.2,
+    "metascore": 90,
+    "plot": "A timid clownfish crosses the ocean with a forgetful friend to find his captured son."
+  },
+  {
+    "taste": "animation",
+    "title": "Up",
+    "year": 2009,
+    "rated": "PG",
+    "runtime": "96 min",
+    "genre": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "director": "Pete Docter, Bob Peterson",
+    "actors": "Ed Asner, Jordan Nagai, John Ratzenberger",
+    "imdbRating": 8.3,
+    "metascore": 88,
+    "plot": "An elderly widower ties balloons to his house and flies to South America with a young stowaway."
+  },
+  {
+    "taste": "animation",
+    "title": "Coco",
+    "year": 2017,
+    "rated": "PG",
+    "runtime": "105 min",
+    "genre": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "director": "Lee Unkrich, Adrian Molina",
+    "actors": "Anthony Gonzalez, Gael Garcia Bernal, Benjamin Bratt",
+    "imdbRating": 8.4,
+    "metascore": 81,
+    "plot": "A boy who dreams of being a musician enters the Land of the Dead and finds out his family's history."
+  },
+  {
+    "taste": "animation",
+    "title": "Inside Out",
+    "year": 2015,
+    "rated": "PG",
+    "runtime": "95 min",
+    "genre": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "director": "Pete Docter, Ronnie Del Carmen",
+    "actors": "Amy Poehler, Bill Hader, Phyllis Smith",
+    "imdbRating": 8.1,
+    "metascore": 94,
+    "plot": "The emotions inside a young girl's mind struggle to guide her after her family moves to a new city."
+  },
+  {
+    "taste": "animation",
+    "title": "Ratatouille",
+    "year": 2007,
+    "rated": "G",
+    "runtime": "111 min",
+    "genre": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "director": "Brad Bird, Jan Pinkava",
+    "actors": "Patton Oswalt, Lou Romano, Ian Holm",
+    "imdbRating": 8.1,
+    "metascore": 96,
+    "plot": "A rat who loves cooking teams up with a kitchen boy at a famous Paris restaurant."
+  },
+  {
+    "taste": "animation",
+    "title": "How to Train Your Dragon",
+    "year": 2010,
+    "rated": "PG",
+    "runtime": "98 min",
+    "genre": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "director": "Dean DeBlois, Chris Sanders",
+    "actors": "Jay Baruchel, Gerard Butler, America Ferrera",
+    "imdbRating": 8.1,
+    "metascore": 75,
+    "plot": "A young Viking who is meant to kill dragons befriends an injured one and changes his village."
+  },
+  {
+    "taste": "animation",
+    "title": "Moana",
+    "year": 2016,
+    "rated": "PG",
+    "runtime": "107 min",
+    "genre": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "director": "Ron Clements, John Musker",
+    "actors": "Auli'i Cravalho, Dwayne Johnson, Rachel House",
+    "imdbRating": 7.6,
+    "metascore": 81,
+    "plot": "A chief's daughter sails across the ocean with a demigod to save her island."
+  }
+]

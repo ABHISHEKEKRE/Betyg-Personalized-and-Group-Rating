@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+numpy
+scikit-learn
+hdbscan==0.8.44
+tensorflow==2.22.1
+keras-tuner==1.4.8
+tensorboard
+pinecone==7.3.0

@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Bakbak+One&family=Rubik+Mono+One&display=swap');
+
+.rubik-mono-one-regular {
+  font-family: "Rubik Mono One", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+:root {
+  --primary: #FF6500;
+  --darkBlue: #1E3E62;
+  --deepBlue: #0B192C;
+  --black: #000000;
+}

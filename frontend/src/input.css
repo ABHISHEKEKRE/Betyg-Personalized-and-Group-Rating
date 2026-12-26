@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+  body { font-family: Rubik, system-ui, sans-serif; background: #0B192C; }
+
+  :root {
+    --primary: #FF6500;
+    --darkBlue: #1E3E62;
+    --deepBlue: #0B192C;
+    --black: #000000;
+  }
+
+  a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+  }
+  .on-orange :is(a, button, input, select):focus-visible { outline-color: #0B192C; }
