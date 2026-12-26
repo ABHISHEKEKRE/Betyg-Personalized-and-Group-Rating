@@ -74,6 +74,7 @@ app.get('/api/tmdb/detail/:movieId', tmdbApi.getMovieDetails);
 app.get('/api/tmdb/random', tmdbApi.getRandomMovies);
 app.get('/api/tmdb/category/:category', tmdbApi.getMovies);
 
+app.post('/ext-get-rating', ratingsController.getExtensionRating);
 //my change
 app.get('/api/group-recommendation/:groupId', authController.protect, recommendController.getGroupRecommendation);
 app.post('/api/group/:groupId/films', authController.protect, recommendController.getGroupFilms);
